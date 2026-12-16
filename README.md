@@ -4,6 +4,8 @@ Check a software inventory or reconstruct a notification timeline locally. Insta
 
 ## Inventory review and notification timing
 
+OpenAudit is an [SPDX supporter](https://spdx.dev/). The Free CLI checks selected fields in a compact SPDX 3.0.1 JSON-LD inventory. This support implies no membership, certification or endorsement by the SPDX project.
+
 Version 1.1.0 includes two offline commands. Both are independent of the exploitation review below. No feed or license is needed.
 
 ~~~sh
