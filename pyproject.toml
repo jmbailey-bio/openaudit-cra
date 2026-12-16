@@ -1,0 +1,17 @@
+[build-system]
+requires = []
+build-backend = "build_wheel"
+backend-path = ["."]
+
+[project]
+name = "openaudit-cra"
+version = "1.1.0"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+description = "OpenAudit CRA local Free static checks"
+requires-python = ">=3.11"
+readme = "README.md"
+dependencies = []
+
+[project.scripts]
+openaudit-cra = "oa_cra.cli:main"
