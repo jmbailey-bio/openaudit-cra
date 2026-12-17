@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="154" height="24" viewBox="0 0 154 24" role="img" aria-label="Uses OpenAudit CRA">
+  <title>Uses OpenAudit CRA</title>
+  <rect width="154" height="24" rx="5" fill="#203044"/>
+  <path fill="#005a70" d="M105 0H149q5 0 5 5v14q0 5-5 5H105Z"/>
+  <g fill="#ffffff" font-family="DejaVu Sans, Verdana, sans-serif" text-anchor="middle" font-size="12">
+    <text x="52.5" y="16.5">Uses OpenAudit</text>
+    <text x="129.5" y="16.5" font-weight="bold">CRA</text>
+  </g>
+</svg>

@@ -68,6 +68,20 @@ The comparison binds the manifest path, versioned package URL and algorithm. It 
 - `CRA-HASH-MISSING` flags a vanished digest, component or previously pinned coordinate. An intentional rename or version upgrade can also trigger review.
 - The JSON lists the manifest, package, algorithm and short before/after IDs derived from the normalized sets. `absent` means there was no value. Short IDs are for display only. The scanner never fetches package bytes. A matching declaration alone cannot verify the artifact.
 
+## Pricing
+
+Free runs locally without a key. Monthly USD pricing is **$39 Pro**, **$119 Team** and **$299 Org**. The **$149 Cloud Bundle** includes both CRA Team and AgentGate Team.
+
+[Purchasing, invoices, data flow and pinned CI examples](PROCUREMENT.md)
+
+## README badge
+
+If you use this check, copy [the static SVG](badges/openaudit-cra.svg) into your own `badges/` folder and paste this line in your README. It shows adoption. It makes no claim about the latest result or certification and needs no badge service.
+
+~~~markdown
+[![Uses OpenAudit CRA](./badges/openaudit-cra.svg)](https://github.com/jmbailey-bio/openaudit-cra)
+~~~
+
 ## Evidence contract
 
 Use one JSON object from a trusted, independent data preparation step. Keep it outside the proposed PR. The verifier checks that the files correspond to the snapshot. An administrator must establish its origin. A digest supplied by the same untrusted writer cannot establish authenticity.
